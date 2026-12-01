@@ -11,6 +11,7 @@ input/
 output/
 rawdata.xlsx
 *.xlsm
+!员工出勤情况看板_已脱敏.xlsm
 ~$*.xlsx
 
 # Mapping and generated spreadsheets (keep only the published sample)
