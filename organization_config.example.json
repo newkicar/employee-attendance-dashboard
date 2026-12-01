@@ -1,0 +1,34 @@
+{
+  "paths": {
+    "attendance_folder": "./input/attendance",
+    "exclude_file": "./input/excluded.xlsx",
+    "department_mapping_file": "./input/department_mapping.xlsx",
+    "output_file": "./output/attendance_analysis.xlsx",
+    "diagnostic_output_file": null
+  },
+  "companies": {
+    "a": "COMPANY_A",
+    "b": "COMPANY_B",
+    "b_suffix": "_B"
+  },
+  "departments": {
+    "large_customer": "DEPARTMENT_LARGE_CUSTOMER",
+    "business_planning": "DEPARTMENT_BUSINESS_PLANNING",
+    "executive_office": "DEPARTMENT_EXECUTIVE_OFFICE",
+    "management_label": "MANAGEMENT_UNIT"
+  },
+  "segments": {
+    "independent": "SEGMENT_INDEPENDENT",
+    "japanese": "SEGMENT_JAPANESE",
+    "outsourcing": "SEGMENT_OUTSOURCING",
+    "product": "SEGMENT_PRODUCT",
+    "project": "SEGMENT_PROJECT"
+  },
+  "center_labels": {
+    "business": "CENTER_BUSINESS",
+    "functional": "CENTER_FUNCTIONAL",
+    "manufacturing": "CENTER_MANUFACTURING",
+    "manufacturing_keyword": "MANUFACTURING_KEYWORD",
+    "research": "CENTER_RESEARCH"
+  }
+}

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local configuration and source data
+organization_config.local.json
+*.local.json
+input/
+output/
+rawdata.xlsx
+*.xlsm
+~$*.xlsx
+
+# Mapping and generated spreadsheets (keep only the published sample)
+*.xlsx
+!员工出勤情况看板_公开版.xlsx
